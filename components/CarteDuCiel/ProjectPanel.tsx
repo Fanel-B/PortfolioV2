@@ -109,6 +109,20 @@ export default function ProjectPanel({ project, number, parcours, onClose }: Pro
           <HiArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
         </Link>
       </div>
+
+      {/* Liens en plus : un projet lié (ex. l'agent Hermes qui alimente JobBot). */}
+      {project.liens?.map((lien) => (
+        <a
+          key={lien.url}
+          href={lien.url}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-4 flex w-fit items-center gap-2 text-sm font-medium text-pro-accent underline decoration-pro-accent/40 underline-offset-4 transition-colors hover:decoration-pro-accent"
+        >
+          {lien.label}
+          <HiOutlineExternalLink size={14} aria-hidden />
+        </a>
+      ))}
     </motion.div>
   );
 }

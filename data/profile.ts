@@ -29,6 +29,8 @@ export interface Project {
   fait?: string;
   /** Page /projets : bloc « La suite ». Vide : le bloc n'est pas affiché. */
   suite?: string;
+  /** Liens en plus de Démo et GitHub (ex. l'agent Hermes qui alimente JobBot). */
+  liens?: { label: string; url: string }[];
 }
 
 export interface TimelineItem {
@@ -259,6 +261,12 @@ export const profile = {
         'Trier les offres de stage à la main prend un temps fou. Ma première version affichait en plus des offres générées par IA, pas de vraies offres.',
       fait: "J'ai tout reconstruit : un collecteur Python récupère de vraies offres de stage, elles sont stockées dans PostgreSQL et servies par un site Next.js en ligne. Le score personnalisé selon le profil est en cours.",
       suite: "Finir le score personnalisé selon le profil, puis rouvrir les offres d'alternance.",
+      liens: [
+        {
+          label: "Hermes, l'agent qui collecte les offres",
+          url: 'https://github.com/Fanel-B/hermes-agent-ops/blob/main/cases/jobbot.md',
+        },
+      ],
     },
   ] as Project[],
   // Côté humain : les valeurs « …_ICI » s'affichent comme « à venir »

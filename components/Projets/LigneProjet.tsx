@@ -160,6 +160,20 @@ export default function LigneProjet({
                       )}
                     </div>
                   )}
+
+                  {/* Liens en plus : un projet lié (ex. l'agent Hermes qui alimente JobBot). */}
+                  {project.liens?.map((lien) => (
+                    <a
+                      key={lien.url}
+                      href={lien.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-5 flex w-fit items-center gap-2 font-medium text-papier-accent underline decoration-papier-accent/40 underline-offset-4 transition-colors hover:decoration-papier-accent"
+                    >
+                      {lien.label}
+                      <HiOutlineExternalLink size={16} aria-hidden />
+                    </a>
+                  ))}
                 </div>
               </article>
             </div>
