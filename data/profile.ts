@@ -251,7 +251,7 @@ export const profile = {
       stack: ['Next.js', 'Tailwind CSS', 'PostgreSQL', 'Python'],
       githubUrl: 'https://github.com/Fanel-B/jobbot',
       demoUrl: 'https://jobbot-orcin.vercel.app',
-      image: '/static/images/projects/jobbot.jpg',
+      image: '/static/images/projects/jobbot-v2.jpg',
       status: 'amelioration',
       parcours: ['dev'],
       reperes: 'Solo · V1 en avril 2026, V2 depuis mi-octobre 2026 · Next.js, PostgreSQL, Python',
